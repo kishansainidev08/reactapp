@@ -1,6 +1,6 @@
 const About= ()=>{
     return <>
-    <h1>This is about us page-updated</h1>
+    <h1>This is about us page-updated second time</h1>
     </>
 } 
 
