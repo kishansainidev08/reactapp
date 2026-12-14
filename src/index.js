@@ -2,7 +2,7 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import reportWebVitals from './reportWebVitals';
-import { HashRouter, Route, Routes } from 'react-router';
+import { BrowserRouter, HashRouter, Route, Routes } from 'react-router';
 import About from './AboutUs/AboutUs';
 import Root from './Root/Root';
 import App from './App';
@@ -12,7 +12,7 @@ import Work from './Work/Work';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <HashRouter>
+    <BrowserRouter basename='/reactapp'>
   <Routes>
     <Route Component={Root}>
       <Route index Component={App} />
@@ -21,7 +21,7 @@ root.render(
       <Route path='about' Component={About} />
   </Route>
   </Routes>
-  </HashRouter>
+  </BrowserRouter>
   </React.StrictMode>
 );
 
