@@ -2,7 +2,11 @@ import React from 'react'
 
 const Footer = () => {
   return (
-    <div>&copy; Copyright {new Date().getFullYear()} All Rights Reserved.</div>
+    <footer className="site-footer">
+      <span>Studio Sunday</span>
+      <span>Independent by nature. Better together.</span>
+      <span>&copy; {new Date().getFullYear()}</span>
+    </footer>
   )
 }
 

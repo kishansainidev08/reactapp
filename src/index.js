@@ -2,22 +2,26 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import reportWebVitals from './reportWebVitals';
-import { BrowserRouter, Route, Routes } from 'react-router';
+import { HashRouter, Route, Routes } from 'react-router';
 import About from './AboutUs/AboutUs';
 import Root from './Root/Root';
 import App from './App';
+import Services from './Services/Services';
+import Work from './Work/Work';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-  <BrowserRouter basename='/reactapp'>
+    <HashRouter>
   <Routes>
-  <Route Component={Root}> 
-     <Route index path='' Component={App} />
-   <Route path='/about' Component={About} />
+    <Route Component={Root}>
+      <Route index Component={App} />
+      <Route path='work' Component={Work} />
+      <Route path='services' Component={Services} />
+      <Route path='about' Component={About} />
   </Route>
   </Routes>
-  </BrowserRouter>
+  </HashRouter>
   </React.StrictMode>
 );
 
