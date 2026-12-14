@@ -12,7 +12,7 @@ import Work from './Work/Work';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <BrowserRouter basename='/reactapp'>
+    <HashRouter>
   <Routes>
     <Route Component={Root}>
       <Route index Component={App} />
@@ -21,7 +21,7 @@ root.render(
       <Route path='about' Component={About} />
   </Route>
   </Routes>
-  </BrowserRouter>
+  </HashRouter>
   </React.StrictMode>
 );
 
